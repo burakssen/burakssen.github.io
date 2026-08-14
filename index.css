@@ -83,7 +83,8 @@ main,
 
 .hero {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 132px;
+    /* ponytail: native grid with avatar first column */
+    grid-template-columns: auto minmax(0, 1fr);
     gap: 42px;
     align-items: center;
     padding: 72px 0 56px;
@@ -162,13 +163,13 @@ h1 {
 }
 
 .hero-portrait {
-    justify-self: end;
+    justify-self: start;
 }
 
 .avatar {
     display: block;
-    width: 132px;
-    height: 132px;
+    width: 168px;
+    height: 168px;
     border: 1px solid var(--border);
     border-radius: 50%;
     object-fit: cover;
@@ -341,11 +342,6 @@ h1 {
         grid-template-columns: 1fr;
         gap: 24px;
         padding: 46px 0;
-    }
-
-    .hero-portrait {
-        justify-self: start;
-        order: -1;
     }
 
     h1 {
